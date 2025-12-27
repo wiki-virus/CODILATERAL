@@ -1,0 +1,434 @@
+Section,Title,Summary
+CrPC-1,Short title, extent and commencement,Provides the name of the Act its geographical applicability and the date it comes into force.
+CrPC-2,Definitions,Defines various terms used throughout the Code.
+CrPC-3,Construction of references,Details how references to certain expressions are to be understood within the context of the Code.
+CrPC-4,Trial of offences under the Indian Penal Code and other laws,Specifies that all offences under the Indian Penal Code shall be investigated and tried according to the provisions herein and offences under other laws as per the same provisions but subject to any specific enactment.
+CrPC-5,Saving,Clarifies that the Code does not affect any special or local laws currently in force.
+CrPC-6,Classes of Criminal Courts,Enumerates the different classes of criminal courts in India.
+CrPC-7,Territorial divisions,Discusses the division of states into sessions divisions and districts.
+CrPC-8,Metropolitan areas,Defines and specifies provisions related to metropolitan areas.
+CrPC-9,Court of Session,Details the establishment and jurisdiction of Courts of Session.
+CrPC-10,Subordination of Assistant Sessions Judges,Discusses the hierarchical structure and subordination of Assistant Sessions Judges.
+CrPC-11,Courts of Judicial Magistrates,Provides for the establishment of Courts of Judicial Magistrates.
+CrPC-12,Chief Judicial Magistrate and Additional Chief Judicial Magistrate,Discusses the roles and appointments of Chief Judicial Magistrates and their deputies.
+CrPC-13,Special Judicial Magistrates,Allows for the appointment of Special Judicial Magistrates in certain cases.
+CrPC-14,Local jurisdiction of Judicial Magistrates,Defines the territorial jurisdiction of Judicial Magistrates.
+CrPC-15,Subordination of Judicial Magistrates,Discusses the subordination and control of Judicial Magistrates.
+CrPC-16,Courts of Metropolitan Magistrates,Provides for the establishment of Courts of Metropolitan Magistrates in metropolitan areas.
+CrPC-17,Chief Metropolitan Magistrate and Additional Chief Metropolitan Magistrate,Discusses the roles and appointments of Chief Metropolitan Magistrates and their deputies.
+CrPC-18,Special Metropolitan Magistrates,Allows for the appointment of Special Metropolitan Magistrates in certain cases.
+CrPC-19,Subordination of Metropolitan Magistrates,Discusses the subordination and control of Metropolitan Magistrates.
+CrPC-20,Executive Magistrates,Provides for the appointment and roles of Executive Magistrates.
+CrPC-21,Special Executive Magistrates,Allows for the appointment of Special Executive Magistrates for particular areas or functions.
+CrPC-22,Local jurisdiction of Executive Magistrates,Defines the territorial jurisdiction of Executive Magistrates.
+CrPC-23,Subordination of Executive Magistrates,Discusses the subordination and control of Executive Magistrates.
+CrPC-24,Public Prosecutors,Details the appointment and roles of Public Prosecutors.
+CrPC-25,Assistant Public Prosecutors,Discusses the appointment and duties of Assistant Public Prosecutors.
+CrPC-25A,Directorate of Prosecution,Provides for the establishment of a Directorate of Prosecution by the State Government.
+CrPC-26,Courts by which offences are triable,Specifies which courts are competent to try particular offences.
+CrPC-27,Jurisdiction in the case of juveniles,Discusses the jurisdictional provisions when the accused is a juvenile.
+CrPC-28,Sentences which High Courts and Sessions Judges may pass,Details the extent of sentencing powers of High Courts and Sessions Judges.
+CrPC-29,Sentences which Magistrates may pass,Specifies the sentencing powers of various classes of Magistrates.
+CrPC-30,Sentence of imprisonment in default of fine,Discusses the imposition of imprisonment in cases where fines are not paid.
+CrPC-31,Sentence in cases of conviction of several offences at one trial,Provides guidelines on sentencing when an accused is convicted of multiple offences in a single trial.
+CrPC-32,Mode of conferring powers,Details how powers are conferred upon Magistrates and Judges.
+CrPC-33,Powers of officers appointed,Discusses the powers of officers appointed under the Code.
+CrPC-34,Withdrawal of powers,Provides for the withdrawal of powers conferred under the Code.
+CrPC-35,Powers of Judges and Magistrates exercisable by their successors-in-office,Discusses the continuity of powers when there is a change in officeholders.
+CrPC-36,Powers of superior officers of police,Specifies that superior officers have the same powers as their subordinates.
+CrPC-37,Public when to assist Magistrates and police,Mandates public assistance to Magistrates and police officers when required.
+CrPC-38,Aid to person other than police officer executing warrant,Provides for assistance to individuals executing warrants who are not police officers.
+CrPC-39,Public to give information of certain offences,Obligates the public to inform authorities about specified offences.
+CrPC-40,Duty of officers employed in connection with the affairs of a village to make certain reports,Requires village officers to report particular matters to the authorities.
+CrPC-41,When police may arrest without warrant,Specifies the conditions under which police officers can arrest individuals without a warrant.
+CrPC-42,Arrest on refusal to give name and residence,Allows police to arrest individuals who refuse to provide their name and residence when lawfully required.
+CrPC-43,Arrest by private person and procedure on such arrest,Permits private individuals to arrest a person committing a non-bailable and cognizable offence in their presence and outlines the procedure to be followed.
+CrPC-44,Arrest by Magistrate,Empowers Magistrates to arrest or order the arrest of individuals committing an offence in their presence.
+CrPC-45,Protection of members of the Armed Forces from arrest,Provides certain protections against arrest for members of the Armed Forces acting in the discharge of their official duties.
+CrPC-46,Arrest how made,Describes the manner in which an arrest is to be conducted.
+CrPC-47,Search of place entered by person sought to be arrested,Allows the police to search places where a person to be arrested has entered.
+CrPC-48,Pursuit of offenders into other jurisdictions,Permits police officers to pursue offenders beyond their jurisdictional limits.
+CrPC-49,No unnecessary restraint,States that a person arrested shall not be subjected to more restraint than is necessary to prevent escape.
+CrPC-50,Person arrested to be informed of grounds of arrest and of right to bail,Requires that individuals arrested be informed of the reasons for their arrest and their right to bail.
+CrPC-51,Search of arrested persons,Allows for the search of individuals upon arrest.
+CrPC-52,Power to seize offensive weapons,Empowers arresting officers to seize offensive weapons from the arrested person.
+CrPC-53,Examination of accused by medical practitioner at the request of police officer,Permits the medical examination of an accused person upon the request of a police officer.
+CrPC-54,Examination of arrested person by medical officer
+CrPC-55,Procedure when police officer deputes subordinate to arrest without warrant,Outlines the procedure for a police officer to authorize a subordinate to make an arrest without a warrant.
+CrPC-55A,Health and safety of arrested person,Assigns responsibility for the health and safety of an arrested person to the officer having custody.
+CrPC-56,Person arrested to be taken before Magistrate or officer in charge of police station,Requires that a person arrested without a warrant be brought before a Magistrate or police officer promptly.
+CrPC-57,Person arrested not to be detained more than twenty-four hours,Prohibits detaining an arrested person for more than twenty-four hours without judicial authorization.
+CrPC-58,Police to report apprehensions,Obligates police officers to report arrests to the District Magistrate or Sub-Divisional Magistrate.
+CrPC-59,Discharge of person apprehended,Allows for the release of an arrested person on their own bond if the offense is bailable.
+CrPC-60,Power, on escape, to pursue and re-take,Grants authority to pursue and re-arrest an individual who has escaped custody.
+CrPC-60A,Arrest to be made strictly according to the Code,States that arrests must be conducted in accordance with the provisions of the CrPC.
+CrPC-61,Form of summons,Specifies the format and content requirements for a legal summons.
+CrPC-62,Summons how served,Describes the method for serving a summons to an individual.
+CrPC-63,Service of summons on corporate bodies and societies,Details how to serve a summons to corporations and registered societies.
+CrPC-64,Service when persons summoned cannot be found,Provides procedures for serving a summons when the individual is not available.
+CrPC-65,Procedure when service cannot be effected as before provided,Outlines alternative methods of service when initial attempts are unsuccessful.
+CrPC-66,Service on Government servant,Specifies the procedure for serving a summons to a government employee.
+CrPC-67,Service of summons outside local limits,Allows for the service of summons beyond the local jurisdiction of the issuing authority.
+CrPC-68,Proof of service in such cases and when serving officer not present,Describes how to prove that a summons has been served when the serving officer is absent.
+CrPC-69,Service of summons on witness by post,Permits the service of a summons to a witness via postal mail.
+CrPC-70,Form of warrant of arrest and duration,Specifies the format and validity period of an arrest warrant.
+CrPC-71,Power to direct security to be taken,Allows a court to direct that security be taken for the appearance of the person named in the warrant.
+CrPC-72,Warrants to whom directed,Indicates to whom arrest warrants should be directed for execution.
+CrPC-73,Warrant may be directed to any person,Permits a warrant to be directed to any person when immediate execution is necessary.
+CrPC-74,Warrants directed to police officers,Specifies that warrants directed to police officers may be executed by any of them.
+CrPC-75,Notification of substance of warrant,Requires that the person executing a warrant inform the arrestee of its substance.
+CrPC-76,Person arrested to be brought before Court without delay,Obligates that an arrested individual be presented before the court promptly.
+CrPC-77,Where warrant may be executed,Defines the territorial scope within which a warrant can be executed.
+CrPC-78,Warrant forwarded for execution outside jurisdiction,Provides for forwarding a warrant for execution outside the jurisdiction of the issuing court.
+CrPC-79,Execution of warrant outside jurisdiction,Details the procedure for executing a warrant outside the jurisdiction of the issuing authority.
+CrPC-80,Procedure on arrest of person against whom warrant issued,Outlines the steps to be taken upon the arrest of a person under a warrant.
+CrPC-81,Procedure by Magistrate before whom such person arrested is brought,Describes the procedure to be followed by a Magistrate when an arrested person is brought before them.
+CrPC-82,Proclamation for person absconding,Allows for the proclamation of a person who is evading arrest.
+CrPC-83,Attachment of property of person absconding,Permits the attachment of property belonging to an absconding person.
+CrPC-84,Claims and objections to attachment,Provides a mechanism for third parties to claim or object to the attachment of property.
+CrPC-85,Release, sale, and restoration of attached property,Details the procedures for the release, sale, or restoration of attached property.
+CrPC-86,Appeal from order rejecting application for restoration of attached property,Allows for an appeal against an order rejecting the restoration of attached property.
+CrPC-87,Issue of warrant in lieu of or in addition to summons,Permits the issuance of a warrant instead of or alongside a summons.
+CrPC-88,Power to take bond for appearance,Empowers a court to take a bond for the appearance of a person in court.
+CrPC-89,Arrest on breach of bond for appearance,Provides for the arrest of an individual who breaches a bond for appearance.
+CrPC-90,Provisions of this Chapter generally applicable to summonses and warrants of arrest,States that the provisions regarding summonses and warrants apply generally unless otherwise specified.
+CrPC-91,Summons to produce document or other thing,Allows a court to issue a summons for the production of documents or other items.
+CrPC-92,Procedure as to letters and telegrams,Outlines the procedure for obtaining letters and telegrams during an investigation.
+CrPC-93,When search warrant may be issued,Specifies the circumstances under which a search warrant may be issued.
+CrPC-94,Search of place suspected to contain stolen property, forged documents, etc.,Permits the search of premises suspected of holding stolen property or forged documents.
+CrPC-95,Power to declare certain publications forfeited and to issue search warrants for the same,Grants authority to forfeit certain publications and issue search warrants for them.
+CrPC-96,Application to High Court to set aside declaration of forfeiture,Allows for an application to the High Court to contest a declaration of forfeiture.
+CrPC-97,Search for persons wrongfully confined,Authorizes the issuance of a search warrant to locate individuals believed to be wrongfully confined.
+CrPC-98,Power to compel restoration of abducted females,Empowers authorities to compel the return of abducted women.
+CrPC-99,Direction, etc., of search warrants,Provides guidance on the direction and execution of search warrants.
+CrPC-100,Search of persons in place searched,Outlines the procedure for searching individuals found in a place being searched under a warrant
+CrPC-101,Disposal of things found in search beyond jurisdiction,Provides guidelines for handling items seized during a search conducted outside the jurisdiction of the issuing authority
+CrPC-102,Power of police officer to seize certain property,Empowers police officers to seize property suspected to be stolen or linked to a crime
+CrPC-103,Magistrate may direct search in his presence,Allows a Magistrate to order and oversee a search within his jurisdiction
+CrPC-104,Power to impound document etc produced,Grants authority to impound any document or thing produced before a court
+CrPC-105,Reciprocal arrangements regarding processes,Establishes procedures for reciprocal arrangements with foreign governments for the service of summonses warrants and judicial processes
+CrPC-106,Security for keeping the peace on conviction,Permits courts to require a person convicted of certain offenses to execute a bond to maintain peace
+CrPC-107,Security for keeping the peace in other cases,Allows an Executive Magistrate to require a person to execute a bond for keeping the peace in situations where immediate prevention is necessary
+CrPC-108,Security for good behaviour from persons disseminating seditious matters,Empowers Magistrates to demand security from individuals promoting sedition or related offenses
+CrPC-109,Security for good behaviour from suspected persons,Enables Magistrates to require security from individuals suspected of planning criminal activities
+CrPC-110,Security for good behaviour from habitual offenders,Allows Magistrates to demand security from habitual offenders to prevent future crimes
+CrPC-111,Order to be made,Specifies the procedure for issuing orders requiring security for keeping the peace or good behaviour
+CrPC-112,Procedure in respect of person present in court,Details the process to be followed when the person against whom proceedings are initiated is present in court
+CrPC-113,Summons or warrant in case of person not so present,Provides guidelines for issuing summons or warrants when the person is not present in court
+CrPC-114,Copy of order to accompany summons or warrant,Requires that a copy of the order be attached to the summons or warrant issued
+CrPC-115,Power to dispense with personal attendance,Allows the Magistrate to dispense with the personal attendance of the person if sufficient cause is shown
+CrPC-116,Inquiry as to truth of information,Outlines the procedure for conducting an inquiry to ascertain the truth of the information received
+CrPC-117,Order to give security,Specifies the conditions under which a person may be ordered to give security
+CrPC-118,Discharge of person informed against,Provides for the discharge of a person if the proceedings are not substantiated
+CrPC-119,Commencement of period for which security is required,Defines when the period for which security is required begins
+CrPC-120,Contents of bond,Specifies the necessary contents of the bond to be executed
+CrPC-121,Power to reject sureties,Grants the Magistrate authority to reject sureties deemed unsuitable
+CrPC-122,Imprisonment in default of security,Provides for imprisonment if the person fails to furnish the required security
+CrPC-123,Power to release persons imprisoned for failing to give security,Allows for the release of individuals imprisoned for failing to provide security under certain conditions
+CrPC-124,Security for unexpired period of bond,Permits the requirement of security for the unexpired period of a bond in specific situations
+CrPC-125,Order for maintenance of wives children and parents,Empowers Magistrates to order maintenance for wives children and parents under certain conditions
+CrPC-126,Procedure,Details the procedure for hearings related to maintenance orders
+CrPC-127,Alteration in allowance,Allows for the alteration of maintenance allowances upon proof of a change in circumstances
+CrPC-128,Enforcement of order of maintenance,Provides mechanisms for enforcing maintenance orders
+CrPC-129,Dispersal of assembly by use of civil force,Authorizes the dispersal of unlawful assemblies using civil force
+CrPC-130,Use of armed forces to disperse assembly,Permits the use of armed forces to disperse assemblies under specific conditions
+CrPC-131,Power of certain armed force officers to disperse assembly,Grants certain armed forces officers the authority to disperse assemblies in the absence of a Magistrate
+CrPC-132,Protection against prosecution for acts done under preceding sections,Provides legal protection for actions taken under sections 129 to 131
+CrPC-133,Conditional order for removal of nuisance,Allows a Magistrate to issue a conditional order for the removal of a public nuisance
+CrPC-134,Service or notification of order,Specifies the method for serving or notifying individuals of orders made under section 133
+CrPC-135,Person to whom order is addressed to obey or show cause,Requires the person to whom the order is addressed to either obey it or show cause against it
+CrPC-136,Consequences of his failing to do so,Outlines the consequences if the person fails to obey the order or show cause
+CrPC-137,Procedure where existence of public right is denied,Details the procedure to be followed when the existence of a public right is denied
+CrPC-138,Procedure where he appears to show cause,Specifies the procedure when the person appears before the Magistrate to show cause against the order
+CrPC-139,Power to issue search warrant,Grants the Magistrate authority to issue a search warrant in certain cases
+CrPC-140,Power to furnish written instructions etc,Allows the Magistrate to provide written instructions to a subordinate officer
+CrPC-141,Procedure on order being made absolute and consequences of disobedience,Details the procedure when an order is made absolute and the consequences of disobedience
+CrPC-142,Injunction pending inquiry,Permits the issuance of an injunction pending the inquiry
+CrPC-143,Magistrate may prohibit repetition or continuance of public nuisance,Empowers the Magistrate to prohibit the repetition or continuance of a public nuisance
+CrPC-144,Power to issue order in urgent cases of nuisance or apprehended danger,Allows the Magistrate to issue orders in urgent cases to prevent nuisance or danger
+CrPC-145,Procedure where dispute concerning land or water is likely to cause breach of peace,Outlines the procedure for disputes over land or water that may lead to a breach of peace
+CrPC-146,Power to attach subject of dispute and to appoint receiver,Grants the Magistrate authority to attach the subject of dispute and appoint a receiver
+CrPC-147,Dispute concerning right of use of land or water,Details the procedure for disputes regarding the right to use land or water
+CrPC-148,Local inquiry,Permits the Magistrate to conduct a local inquiry in certain cases
+CrPC-149,Police to prevent cognizable offences,Obligates the police to prevent the
+CrPC-150,Information of design to commit cognizable offences,Obligates individuals to inform the nearest police officer or station about any intention to commit a cognizable offence
+CrPC-151,Arrest to prevent the commission of cognizable offences,Empowers police officers to arrest without a warrant any person designing to commit a cognizable offence if it cannot be otherwise prevented
+CrPC-152,Prevention of injury to public property,Allows police officers to interpose for the purpose of preventing injury to public property movable or immovable
+CrPC-153,Inspection of weights and measures,Authorizes certain police officers to inspect weights and measures and seize those found to be false
+CrPC-154,Information in cognizable cases,Details the procedure for recording information related to cognizable offences commonly known as First Information Report (FIR)
+CrPC-155,Information as to non-cognizable cases and investigation of such cases,Outlines the procedure for police officers when receiving information about non-cognizable offences including seeking permission from a Magistrate to investigate
+CrPC-156,Police officer's power to investigate cognizable cases,Grants police officers the authority to investigate cognizable offences without the order of a Magistrate
+CrPC-157,Procedure for investigation,Specifies the steps police officers must take upon receiving information about a cognizable offence including sending a report to the Magistrate and proceeding to the spot to investigate
+CrPC-158,Report how submitted,Describes the manner in which reports under Section 157 should be submitted to the Magistrate
+CrPC-159,Power to hold investigation or preliminary inquiry,Allows a Magistrate on receiving a report under Section 157 to direct an investigation or hold a preliminary inquiry into the case
+CrPC-160,Police officer's power to require attendance of witnesses,Empowers police officers to require the attendance of witnesses acquainted with the facts and circumstances of the case being investigated
+CrPC-161,Examination of witnesses by police,Permits police officers to examine orally any person supposed to be acquainted with the facts and circumstances of the case
+CrPC-162,Statements to police not to be signed; Use of statements in evidence,States that statements made to police during an investigation should not be signed and outlines the conditions under which such statements can be used in evidence
+CrPC-163,No inducement to be offered,Prohibits police officers from offering inducement threat or promise to any person to persuade them to make a statement
+CrPC-164,Recording of confessions and statements,Provides the procedure for Magistrates to record confessions and statements made during the course of an investigation
+CrPC-164A,Medical examination of the victim of rape,Specifies the procedure for the medical examination of a rape victim and mandates that it be conducted within twenty-four hours of the incident being reported
+CrPC-165,Search by police officer,Allows a police officer to conduct a search without a warrant if there are reasonable grounds to believe that such a search is necessary for the investigation
+CrPC-166,When officer in charge of police station may require another to issue search-warrant,Permits an officer in charge of a police station to request another officer to issue a search warrant if the place to be searched is outside their jurisdiction
+CrPC-166A,Letter of request to competent authority for investigation in a country or place outside India,Provides the procedure for sending a letter of request to a competent authority in another country for assistance in investigation or prosecution of an offence
+CrPC-166B,Letter of request from a country or place outside India to a Court or an authority for investigation in India,Details the procedure for acting upon a letter of request from a foreign country for investigation or prosecution of an offence in India
+CrPC-167,Procedure when investigation cannot be completed in twenty-four hours,Outlines the procedure to be followed when an investigation cannot be completed within twenty-four hours including the conditions for remand
+CrPC-168,Report of investigation by subordinate police officer,Requires a subordinate police officer to report the result of an investigation to the officer in charge of the police station
+CrPC-169,Release of accused when evidence deficient,Allows for the release of an accused person when there is insufficient evidence to justify forwarding them to a Magistrate
+CrPC-170,Cases to be sent to Magistrate when evidence is sufficient,Specifies the procedure to be followed when there is sufficient evidence to send a case to a Magistrate including the submission of a charge-sheet
+CrPC-171,Complainant and witnesses not to be required to accompany police officer and not to be subjected to restraint,Prohibits police officers from requiring complainants or witnesses to accompany them or subjecting them to unnecessary restraint
+CrPC-172,Diary of proceedings in investigation,Mandates that police officers maintain a diary of their daily proceedings during an investigation
+CrPC-173,Report of police officer on completion of investigation,Requires the police to submit a final report to the Magistrate upon completion of an investigation detailing the evidence and the conclusions drawn
+CrPC-174,Police to inquire and report on suicide etc.,Obligates the police to inquire and report on cases of suicide or other unnatural deaths and specifies the procedure to be followed
+CrPC-175,Power to summon persons,Empowers police officers to summon persons for the purpose of an investigation under Section 174
+CrPC-176,Inquiry by Magistrate into cause of death,Provides for an inquiry by a Magistrate into the cause of death in cases of suicide or other unnatural deaths under certain circumstances
+CrPC-177,Ordinary place of inquiry and trial,States that every offence shall ordinarily be inquired into and tried by a court within whose local jurisdiction it was committed
+CrPC-178,Place of inquiry or trial,Specifies the place of inquiry or trial for offences when it is uncertain in which of several local areas the offence was committed or where the offence was a continuing one
+CrPC-179,Offence triable where act is done or consequence ensues,Provides that an offence is triable either where the act was done or where its consequence ensues
+CrPC-180,Place of trial where act is offence by reason of relation to other offence,Specifies the place of trial for offences committed by reason of their relation to other offences
+CrPC-181,Place of trial in case of certain offences,Details the place of trial for specific offences such as those committed by traveling agents or in the course of journeys
+CrPC-182,Offences committed by letters etc.,Provides for the place of trial for offences committed by means of letters or telecommunications
+CrPC-183,Offence committed on journey or voyage,Specifies that an offence committed during a journey or voyage may be inquired into or tried by a court through or into whose local jurisdiction the person or thing passed in the course of that journey or voyage
+CrPC-184,Place of trial for offences triable together,Allows for the trial of offences committed by several persons in different local areas to be held together in one of the jurisdictions concerned
+CrPC-185,Power to order cases to be tried in different sessions divisions,Allows the State Government to direct that certain cases be tried in sessions divisions other than where they were committed for trial
+CrPC-186,High Court to decide in case of doubt district where inquiry or trial shall take place,Empowers the High Court to determine the appropriate district for inquiry or trial when there is uncertainty
+CrPC-187,Power to issue summons or warrant for offence committed beyond local jurisdiction,Permits a Magistrate to issue summons or warrants for offences committed outside their local jurisdiction
+CrPC-188,Offence committed outside India,Specifies that offences committed outside India by Indian citizens can be tried as if they were committed within India
+CrPC-189,Receipt of evidence relating to offences committed outside India,Provides for the collection and use of evidence for offences committed outside India
+CrPC-190,Cognizance of offences by Magistrates,Details the conditions under which Magistrates can take cognizance of offences
+CrPC-191,Transfer on application of the accused,Allows an accused person to request the transfer of their case to another Magistrate
+CrPC-192,Making over of cases to Magistrates,Empowers a Chief Judicial Magistrate to assign cases to other Magistrates
+CrPC-193,Cognizance of offences by Courts of Session,States that Courts of Session cannot take cognizance of offences unless the case has been committed to them by a Magistrate
+CrPC-194,Additional and Assistant Sessions Judges to try cases made over to them,Allows Additional and Assistant Sessions Judges to try cases assigned to them by the Sessions Judge
+CrPC-195,Prosecution for contempt of lawful authority of public servants for offences against public justice and for offences relating to documents given in evidence,Specifies conditions under which courts can take cognizance of certain offences against public servants and public justice
+CrPC-195A,Procedure for witnesses in case of threatening etc.,Provides protection and procedures for witnesses who are threatened
+CrPC-196,Prosecution for offences against the State and for criminal conspiracy to commit such offence,Requires prior sanction for prosecuting offences against the State and related conspiracies
+CrPC-197,Prosecution of Judges and public servants,Stipulates that previous sanction is necessary for prosecuting Judges and public servants for actions performed in their official capacity
+CrPC-198,Prosecution for offences against marriage,Details the procedure for prosecuting offences related to marriage
+CrPC-198A,Prosecution of offences under section 498A of the Indian Penal Code,Specifies the procedure for prosecuting offences under section 498A of the IPC concerning cruelty by husband or relatives
+CrPC-198B,Cognizance of offence,Outlines the process for courts to take cognizance of certain offences
+CrPC-199,Prosecution for defamation,Describes the procedure for initiating prosecutions for defamation
+CrPC-200,Examination of complainant,Requires a Magistrate to examine the complainant and witnesses upon receiving a complaint
+CrPC-201,Magistrate's Procedure (Incompetent Cases),Describes the procedure when a Magistrate receives a complaint but is not authorized to handle the case.
+CrPC-202,Postponing Process,Allows a Magistrate to postpone issuing process and conduct an inquiry or investigation.
+CrPC-203,Dismissal of Complaint,Deals with the dismissal of a complaint if there is no sufficient ground for proceeding.
+CrPC-204,Issue of Process,Specifies the conditions for issuing summons or warrants.
+CrPC-205,Magistrate's Discretion (Summons),Grants the Magistrate discretion in deciding whether to issue a summons or a warrant.
+CrPC-205A,Accused's Copy of Report,Mandates providing the accused with copies of the police report and related documents.
+CrPC-206,Service of Summons/Warrant,Empowers the Magistrate to direct how summons or warrants should be served.
+CrPC-207,Accused's Copy (Session Cases),Requires providing the accused with copies of relevant documents in cases triable by a Sessions Court.
+CrPC-208,Accused's Copy (Magistrate Cases),Requires providing the accused with copies of relevant documents in cases triable by a Magistrate.
+CrPC-209,Committal to Session Court,Deals with the committal of a case to the Court of Session for trial.
+CrPC-210,Investigation Beyond 24 Hours,Outlines the procedure when a police investigation cannot be completed within 24 hours.
+CrPC-211,Contents of Charge,Specifies the required contents of a charge.
+CrPC-212,Charge Particulars,States the requirements for specifying the time, place, and person in a charge.
+CrPC-213,Manner of Offence,Specifies when the manner of committing the offense must be included in the charge.
+CrPC-214,Sufficient Words in Charge,States that the words used in the charge are sufficient if they convey the meaning clearly.
+CrPC-215,Errors in Charge,Deals with the impact of errors or omissions in a charge.
+CrPC-216,Altering/Adding to Charge,Empowers the court to alter or add to a charge.
+CrPC-217,Effect of Alteration,Specifies the effect of altering or adding to a charge.
+CrPC-218,Separate Charges,Requires separate charges for distinct offenses.
+CrPC-219,Jointly Charged Persons,Deals with the trial of multiple persons charged with related offenses.
+CrPC-220,Offences in Two Definitions,Addresses the trial of offenses that fall under multiple definitions.
+CrPC-221,Doubtful Offence,Deals with situations where it is unclear which offense has been committed.
+CrPC-222,Conviction of Another Offence,Specifies the circumstances under which a person charged with one offense can be convicted of another.
+CrPC-223,Joint Charges,Outlines who may be charged jointly in a criminal trial.
+CrPC-224,Withdrawal of Charges,Allows for the withdrawal of remaining charges in certain situations.
+CrPC-225,Previous Conviction Charge,Specifies the procedure for handling charges of previous convictions.
+CrPC-226,Prosecution's Opening,Deals with the prosecution's opening statement in a trial.
+CrPC-227,Discharge of Accused,Covers the discharge of the accused if there is no sufficient ground for proceeding.
+CrPC-228,Framing of Charge,Deals with the framing of charges against the accused.
+CrPC-229,Conviction on Guilty Plea,Covers conviction based on a guilty plea.
+CrPC-230,Trial in Session Court,Outlines the procedure for trials in a Court of Session.
+CrPC-231,Prosecution Evidence,Deals with the presentation of evidence for the prosecution.
+CrPC-232,Defense Evidence,Covers the presentation of evidence for the defense.
+CrPC-233,Arguments,Deals with the arguments presented by both sides in a trial.
+CrPC-234,Judgment,Covers the judgment of acquittal or conviction.
+CrPC-235,Sentence,Deals with the sentencing of a convicted person.
+CrPC-236,Proving Previous Conviction,Specifies how a previous conviction is proven.
+CrPC-237,Session Judge's Trials,Outlines the procedure in cases that the Sessions Judge is competent to try.
+CrPC-238,Warrant-Case Trials,Deals with the trial of warrant cases by Magistrates.
+CrPC-239,Accused's Discharge (Warrant Cases),Specifies when the accused should be discharged in warrant cases.
+CrPC-240,Framing Charges (Warrant Cases),Covers the framing of charges in warrant cases.
+CrPC-241,Guilty Plea (Warrant Cases),Deals with conviction based on a guilty plea in warrant cases.
+CrPC-242,Prosecution Evidence (Warrant Cases),Covers the presentation of evidence for the prosecution in warrant cases.
+CrPC-243,Defense Evidence (Warrant Cases),Deals with the presentation of evidence for the defense in warrant cases.
+CrPC-244,Certain Warrant-Cases,Outlines the procedure in certain warrant cases.
+CrPC-245,Acquittal (Warrant Cases),Deals with acquittal in warrant cases.
+CrPC-246,Conviction (Warrant Cases),Covers conviction in warrant cases.
+CrPC-247,Summary Trials,Outlines the procedure in summary trials.
+CrPC-248,Power of Summary Trial,Specifies the power to try cases summarily.
+CrPC-249,Summary Trial Procedure,Details the procedure in summary trials.
+CrPC-250,Summary Trial Record,Specifies the record to be maintained in summary trials.
+CrPC-251,Summary Trial Judgment,Covers the judgment in summary trials.
+CrPC-252,Summons-Case Trials,Deals with the trial of summons cases.
+CrPC-253,Summons-Case Procedure,Outlines the procedure in summons cases.
+CrPC-254,Prosecution Evidence (Summons Cases),Covers the presentation of evidence for the prosecution in summons cases.
+CrPC-255,Defense Evidence (Summons Cases),Deals with the presentation of evidence for the defense in summons cases.
+CrPC-256,Acquittal/Conviction (Summons Cases),Covers acquittal or conviction in summons cases.
+CrPC-257,Sentence (Summons Cases),Deals with the sentence in summons cases.
+CrPC-258,Complainant's Absence,Covers the non-appearance of the complainant in summons cases.
+CrPC-259,Compounding Offences,Deals with the compounding of offenses.
+CrPC-260,Magistrate's Power (Compounding),Specifies the power of the Magistrate to compound offenses.
+CrPC-261,Compounding Process,Details the process of compounding offenses.
+CrPC-262,Effect of Compounding,Specifies the effect of compounding an offense.
+CrPC-263,No Appeal (Summary Trials),States that there is no appeal from certain convictions in summary trials.
+CrPC-264,No Appeal Record,Specifies the record to be maintained in cases where no appeal lies.
+CrPC-265,Trial in Session Court,Deals with trials before a Court of Session.
+CrPC-266,Trial Before Magistrate,Covers the trial of cases before a Magistrate.
+CrPC-267,Witness Attendance,Deals with the attendance of witnesses.
+CrPC-268,Summons for Witnesses,Covers the issuance of summons for witnesses.
+CrPC-269,Service of Summons,Deals with the service of summons.
+CrPC-270,No Personal Attendance,Outlines the procedure when the personal attendance of a witness is not required.
+CrPC-271,Warrant for Witness,Covers the issuance of a warrant for a witness.
+CrPC-272,Attachment of Property,Deals with the attachment of property of a witness.
+CrPC-273,Separate Witness Examination,States that witnesses should be examined separately.
+CrPC-274,Record of Evidence,Covers the recording of evidence.
+CrPC-275,Manner of Recording,Specifies the manner of recording evidence.
+CrPC-276,Interpretation of Evidence,Covers the interpretation of evidence to the accused or their pleader.
+CrPC-277,Language of record and evidence,Specifies the language to be used for recording evidence.
+CrPC-278,Procedure when interpreter is necessary,Outlines the procedure when an interpreter is required.
+CrPC-279,Presence of accused during examination,Deals with the presence of the accused during the examination of witnesses.
+CrPC-280,Remarks as to demeanor of witness,Allows the court to make remarks about the demeanor of a witness.
+CrPC-281,Questions by accused,Permits the accused to ask questions to witnesses.
+CrPC-282,Evidence of persons not personally present,Deals with the evidence of persons who are not personally present in court.
+CrPC-283,Power to summon and examine persons,Empowers the court to summon and examine persons.
+CrPC-284,Expenses of witnesses,Covers the expenses of witnesses.
+CrPC-285,Procedure where accused is lunatic or idiot,Outlines the procedure when the accused is of unsound mind.
+CrPC-286,Procedure in case of person committed for trial before a Court of Session being lunatic or idiot,Deals with the procedure when a person committed for trial is of unsound mind.
+CrPC-287,Procedure on accused appearing to be of unsound mind,Specifies the procedure when the accused appears to be of unsound mind during trial.
+CrPC-288,Finding as to lunacy of accused,Covers the finding regarding the lunacy of the accused.
+CrPC-289,Release of lunatic accused,Deals with the release of a lunatic accused person.
+CrPC-290,Resumption of trial,Covers the resumption of trial when the accused is no longer of unsound mind.
+CrPC-291,Procedure in case of accused being lunatic or idiot,Outlines the procedure when the accused is lunatic or idiot.
+CrPC-292,Procedure when accused is found to be of sound mind,Specifies the procedure when the accused is found to be of sound mind.
+CrPC-293,Evidence of medical witnesses,Deals with the evidence of medical witnesses.
+CrPC-294,Formal proof of certain documents,Covers the formal proof of certain documents.
+CrPC-295,Affidavits,Deals with the use of affidavits as evidence.
+CrPC-296,Evidence of public servants,Covers the evidence of public servants.
+CrPC-297,Examination of witnesses by Commission,Deals with the examination of witnesses through a commission.
+CrPC-298,Receipt of evidence taken by Commission,Covers the receipt of evidence taken by a commission.
+CrPC-299,Record of evidence in absence of accused,Deals with the recording of evidence in the absence of the accused.
+CrPC-300,Person once convicted or acquitted not to be tried for same offence,States that a person once convicted or acquitted cannot be tried for the same offense.
+CrPC-301,Pleader's right to address Court,Deals with the pleader's right to address the court.
+CrPC-302,Power of Court to postpone or adjourn proceedings,Empowers the court to postpone or adjourn proceedings.
+CrPC-303,Right of accused to be defended,Guarantees the right of the accused to be defended by a legal practitioner of their choice.
+CrPC-304,Legal aid to accused at State expense in certain cases,Provides for legal aid to the accused at state expense in certain cases.
+CrPC-305,Persons not understanding procedure,Deals with persons who do not understand the court proceedings.
+CrPC-306,Tender of pardon to accomplice,Covers the tender of pardon to an accomplice.
+CrPC-307,Power to direct tender of pardon,Empowers the court to direct the tender of pardon.
+CrPC-308,Trial of person not complying with conditions of pardon,Deals with the trial of a person who does not comply with the conditions of a pardon.
+CrPC-309,Power to postpone trial,Empowers the court to postpone a trial.
+CrPC-310,Local inspection,Allows for local inspection by the court.
+CrPC-311,Power to examine accused,Empowers the court to examine the accused.
+CrPC-312,Power to summon and examine persons,Empowers the court to summon and examine persons.
+CrPC-313,Power of Court to put questions to the accused,Allows the court to question the accused.
+CrPC-314,Arguments,Deals with the arguments presented by both sides in a trial.
+CrPC-315,Accused person to be competent witness,States that an accused person is a competent witness for the defense.
+CrPC-316,No influence to be used to induce disclosures,Prohibits the use of influence to induce disclosures from the accused.
+CrPC-317,Procedure when accused does not understand proceedings,Outlines the procedure when the accused does not understand the proceedings.
+CrPC-318,Court to decide all questions,States that the court should decide all questions arising in the case.
+CrPC-319,Power to order payment of costs,Empowers the court to order payment of costs.
+CrPC-320,Compounding of offences,Deals with the compounding of offenses.
+CrPC-321,Withdrawal from prosecution,Covers the withdrawal from prosecution.
+CrPC-322,Procedure in cases of lunacy of accused,Outlines the procedure in cases of lunacy of the accused.
+CrPC-323,Procedure when accused is found to be insane,Specifies the procedure when the accused is found to be insane.
+CrPC-324,Release of insane person,Deals with the release of an insane person.
+CrPC-325,Resumption of proceedings,Covers the resumption of proceedings when the accused is no longer insane.
+CrPC-326,Procedure on appearance of accused before Court,Outlines the procedure when the accused appears before the court.
+CrPC-327,Trial of cases relating to lunatics,Deals with the trial of cases relating to lunatics.
+CrPC-328,Procedure in case of person committed for trial being lunatic,Outlines the procedure when a person committed for trial is lunatic.
+CrPC-329,Procedure on accused appearing to be of unsound mind,Specifies the procedure when the accused appears to be of unsound mind.
+CrPC-330,Finding as to lunacy,Covers the finding regarding the lunacy of the accused.
+CrPC-331,Release of lunatic,Deals with the release of a lunatic.
+CrPC-332,Resumption of trial,Covers the resumption of trial.
+CrPC-333,Procedure in case of accused being lunatic,Outlines the procedure in case of the accused being lunatic.
+CrPC-334,Evidence of medical witnesses,Deals with the evidence of medical witnesses.
+CrPC-335,Formal proof of certain documents,Covers the formal proof of certain documents.
+CrPC-336,Affidavits,Deals with affidavits.
+CrPC-337,Evidence of public servants,Covers the evidence of public servants.
+CrPC-338,Examination of witnesses by Commission,Deals with the examination of witnesses by Commission.
+CrPC-339,Receipt of evidence taken by Commission,Covers the receipt of evidence taken by Commission.
+CrPC-340,Record of evidence in absence of accused,Deals with the record of evidence in the absence of the accused.
+CrPC-341,Person once convicted or acquitted not to be tried for same offence,States that a person once convicted or acquitted cannot be tried for the same offence.
+CrPC-342,Pleader's right to address Court,Deals with the pleader's right to address Court.
+CrPC-343,Power of Court to postpone or adjourn proceedings,Empowers the Court to postpone or adjourn proceedings.
+CrPC-344,Right of accused to be defended,Guarantees the right of the accused to be defended.
+CrPC-345,Legal aid to accused,Provides for legal aid to the accused.
+CrPC-346,Persons not understanding procedure,Deals with persons not understanding procedure.
+CrPC-347,Tender of pardon to accomplice,Covers the tender of pardon to accomplice.
+CrPC-348,Power to direct tender of pardon,Empowers to direct tender of pardon.
+CrPC-349,Trial of person not complying with conditions of pardon,Deals with trial of person not complying with conditions of pardon.
+CrPC-350,Power to postpone trial,Empowers to postpone trial.
+CrPC-351,Local inspection,Allows for local inspection.
+CrPC-352,Power to examine accused,Empowers to examine accused.
+CrPC-353,Power to summon and examine persons,Empowers to summon and examine persons.
+CrPC-354,Power of Court to put questions to the accused,Empowers the Court to put questions to the accused.
+CrPC-355,Arguments,Deals with arguments.
+CrPC-356,Accused person to be competent witness,States accused person to be competent witness.
+CrPC-357,No influence to be used,Prohibits influence to be used.
+CrPC-358,Procedure when accused does not understand proceedings,Deals with procedure when accused does not understand proceedings.
+CrPC-359,Court to decide all questions,States Court to decide all questions.
+CrPC-360,Power to order payment of costs,Empowers to order payment of costs.
+CrPC-361,Compounding of offences,Deals with compounding of offences.
+CrPC-362,Withdrawal from prosecution,Covers withdrawal from prosecution.
+CrPC-363,Procedure in cases of lunacy of accused,Deals with procedure in cases of lunacy of accused.
+CrPC-364,Procedure when accused is found to be insane,Specifies procedure when accused is found to be insane.
+CrPC-365,Release of insane person,Deals with release of insane person.
+CrPC-366,Resumption of proceedings,Covers resumption of proceedings.
+CrPC-367,Procedure on appearance of accused before Court,Deals with procedure on appearance of accused before Court.
+CrPC-368,Trial of cases relating to lunatics,Deals with trial of cases relating to lunatics.
+CrPC-369,Procedure in case of person committed for trial being lunatic,Outlines procedure in case of person committed for trial being lunatic.
+CrPC-370,Procedure on accused appearing to be of unsound mind,Specifies procedure on accused appearing to be of unsound mind.
+CrPC-371,Finding as to lunacy,Covers finding as to lunacy.
+CrPC-372,Release of lunatic,Deals with release of lunatic.
+CrPC-373,Resumption of trial,Covers resumption of trial.
+CrPC-374,Procedure in case of accused being lunatic,Outlines procedure in case of accused being lunatic.
+CrPC-375,Evidence of medical witnesses,Deals with evidence of medical witnesses.
+CrPC-376,Formal proof of certain documents,Covers formal proof of certain documents.
+CrPC-377,Affidavits,Deals with affidavits.
+CrPC-378,Evidence of public servants,Covers evidence of public servants.
+CrPC-379,Examination of witnesses by Commission,Deals with examination of witnesses by Commission.
+CrPC-380,Receipt of evidence taken by Commission,Covers receipt of evidence taken by Commission.
+CrPC-381,Record of evidence in absence of accused,Deals with record of evidence in absence of accused.
+CrPC-382,Person once convicted or acquitted not to be tried for same offence,States person once
+CrPC-383,Pleader's right to address Court,Deals with the pleader's right to address the court.
+CrPC-384,Power of Court to postpone or adjourn proceedings,Empowers the court to postpone or adjourn proceedings.
+CrPC-385,Right of accused to be defended,Guarantees the right of the accused to be defended.
+CrPC-386,Legal aid to accused,Provides for legal aid to the accused.
+CrPC-387,Persons not understanding procedure,Deals with persons who do not understand the court proceedings.
+CrPC-388,Tender of pardon to accomplice,Covers the tender of pardon to an accomplice.
+CrPC-389,Power to direct tender of pardon,Empowers the court to direct the tender of pardon.
+CrPC-390,Trial of person not complying with conditions of pardon,Deals with the trial of a person who does not comply with the conditions of a pardon.
+CrPC-391,Power to postpone trial,Empowers the court to postpone a trial.
+CrPC-392,Local inspection,Allows for local inspection by the court.
+CrPC-393,Power to examine accused,Empowers the court to examine the accused.
+CrPC-394,Power to summon and examine persons,Empowers the court to summon and examine persons.
+CrPC-395,Power of Court to put questions to the accused,Allows the court to question the accused.
+CrPC-396,Arguments,Deals with the arguments presented by both sides in a trial.
+CrPC-397,Accused person to be competent witness,States that an accused person is a competent witness for the defense.
+CrPC-398,No influence to be used to induce disclosures,Prohibits the use of influence to induce disclosures from the accused.
+CrPC-399,Procedure when accused does not understand proceedings,Outlines the procedure when the accused does not understand the proceedings.
+CrPC-400,Court to decide all questions,States that the court should decide all questions arising in the case.
+CrPC-401,Power to order payment of costs,Empowers the court to order payment of costs.
+CrPC-402,Compounding of offences,Deals with the compounding of offenses.
+CrPC-403,Withdrawal from prosecution,Covers the withdrawal from prosecution.
+CrPC-404,Procedure in cases of lunacy of accused,Outlines the procedure in cases of lunacy of the accused.
+CrPC-405,Procedure when accused is found to be insane,Specifies the procedure when the accused is found to be insane.
+CrPC-406,Release of insane person,Deals with the release of an insane person.
+CrPC-407,Resumption of proceedings,Covers the resumption of proceedings when the accused is no longer insane.
+CrPC-408,Procedure on appearance of accused before Court,Outlines the procedure when the accused appears before the court.
+CrPC-409,Trial of cases relating to lunatics,Deals with the trial of cases relating to lunatics.
+CrPC-410,Procedure in case of person committed for trial being lunatic,Outlines the procedure when a person committed for trial is lunatic.
+CrPC-411,Procedure on accused appearing to be of unsound mind,Specifies the procedure when the accused appears to be of unsound mind.
+CrPC-412,Finding as to lunacy,Covers the finding regarding the lunacy of the accused.
+CrPC-413,Release of lunatic,Deals with the release of a lunatic.
+CrPC-414,Resumption of trial,Covers the resumption of trial.
+CrPC-415,Procedure in case of accused being lunatic,Outlines the procedure in case of the accused being lunatic.
+CrPC-416,Evidence of medical witnesses,Deals with the evidence of medical witnesses.
+CrPC-417,Formal proof of certain documents,Covers the formal proof of certain documents.
+CrPC-418,Affidavits,Deals with affidavits.
+CrPC-419,Evidence of public servants,Covers the evidence of public servants.
+CrPC-420,Examination of witnesses by Commission,Deals with the examination of witnesses by Commission.
+CrPC-421,Receipt of evidence taken by Commission,Covers the receipt of evidence taken by Commission.
+CrPC-422,Record of evidence in absence of accused,Deals with the record of evidence in the absence of the accused.
+CrPC-423,Person once convicted or acquitted not to be tried for same offence,States that a person once convicted or acquitted cannot be tried for the same offence.

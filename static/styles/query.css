@@ -1,0 +1,89 @@
+body{
+    background-color: beige;
+}
+.container{
+    position: absolute;
+    top: 10%;
+}
+.result-div{
+        position: absolute;
+        top: 20%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+
+}
+.result-table {
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        border: 2px solid black;
+    border-top-right-radius: 2px;
+    border-top-left-radius: 2px;
+}
+
+/* Header Row */
+.head {
+    display: grid;
+
+    grid-template-columns: 1fr 2fr 2fr 4fr;
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: #f2f2f2;
+    border-bottom: 2px solid black;
+
+}
+
+/* Data Row */
+.row {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 4fr;
+    width: 100%;
+    border-bottom: 1px solid black;
+    margin: 0px;
+}
+
+/* Individual Cells */
+
+.common, .content {
+    padding: 10px;
+    text-align: center;
+    border-right: 1px solid black;
+    background-color: white;
+    margin: 0px;
+}
+.common{
+    background-color: #e4e4e4;
+}
+
+.pagination{
+        margin-top: auto; /* Push it to the bottom of the flex container */
+        padding: 10px;
+        background-color: beige;
+        border-top: 2px solid black;
+
+    width: 70%;
+}
+.step-links{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.button-common{
+    border-radius: 10px;
+    align-items: center;
+    padding: 0.2rem;
+}
+.up{
+    justify-content: flex-end;
+}
+a{
+    text-decoration: none;
+}
+.last-span,.first-span{
+    color: black;
+}

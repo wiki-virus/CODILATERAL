@@ -1,0 +1,51 @@
+body{
+    background-color: aliceblue;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.column {
+    display: flex;
+    justify-content: space-between; /* Optional, controls spacing between columns */
+  }
+  
+  .colall {
+    flex: 1; /* Each column takes equal width */
+    margin: 10px; /* Optional, space between columns */
+  }
+  
+  h1{
+    text-align: center;
+    font-size-adjust: xx-large;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    text-decoration: underline;
+  
+  }
+hr{
+  height: 2px;
+}
+
+.card{
+    background-color: #5C7285;
+    border: 5px solid black;
+    padding: 10px;
+    margin: auto;
+    
+}
+
+img{
+  border: 2px dashed black;
+  margin:10px, 5px;
+  
+
+}
+.nav-item{
+     
+  font-family: "DM Serif Text", serif;
+  font-weight: bolder;
+  font-style: normal;
+  font-size: x-large;
+
+
+}

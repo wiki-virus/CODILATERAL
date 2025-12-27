@@ -1,0 +1,45 @@
+
+.container{
+    position: absolute;
+    top: 10%;
+}
+.result-div{
+    position: absolute;
+    top: 20%;
+}
+.result-table {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+}
+
+/* Header Row */
+.head {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 4fr;
+    width: 100%;
+    font-weight: bold;
+    background-color: #f2f2f2;
+    border-bottom: 2px solid black;
+}
+
+/* Data Row */
+.row {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 4fr;
+    width: 100%;
+    border-bottom: 1px solid black;
+    margin: 0px;
+}
+
+/* Individual Cells */
+.common, .content {
+    padding: 10px;
+    text-align: center;
+    border-right: 1px solid black;
+    background-color: white;
+    margin: 0px;
+}
+
+

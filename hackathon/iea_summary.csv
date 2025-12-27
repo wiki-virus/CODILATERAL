@@ -1,0 +1,169 @@
+Section,Title,Summary
+IEA-1,Short title, extent and commencement,Specifies the Act's short title, extent of application, and commencement date.
+IEA-2,Repeal of enactments,Lists the enactments repealed by this Act.
+IEA-3,Interpretation-clause,Defines key terms used throughout the Act.
+IEA-4,Evidence may be given of facts in issue and relevant facts,Deals with the admissibility of evidence related to facts in issue and relevant facts.
+IEA-5,Relevancy of facts,Describes the relevancy of facts in legal proceedings.
+IEA-6,Relevancy of facts forming part of same transaction,Addresses the relevancy of facts that are part of the same transaction.
+IEA-7,Facts which are the occasion, cause or effect of facts in issue,Relevance of facts that are the occasion, cause, or effect of facts in issue.
+IEA-8,Motive, preparation and previous or subsequent conduct,Relevance of motive, preparation, and previous or subsequent conduct.
+IEA-9,Facts necessary to explain or introduce relevant facts,Relevance of facts necessary to explain or introduce relevant facts.
+IEA-10,Things said or done by conspirator in reference to common intention,Relevance of things said or done by a conspirator regarding a common intention.
+IEA-11,When facts not otherwise relevant are relevant,Relevance of facts not otherwise relevant under certain circumstances.
+IEA-12,In suits for damages, facts tending to enable Court to determine amount,Relevance of facts in damage suits to determine the amount.
+IEA-13,Facts relevant when right or custom is in question,Relevance of facts when a right or custom is disputed.
+IEA-14,Facts showing existence of course of business,Relevance of facts showing a course of business.
+IEA-15,Certain facts in connection with acts forming part of a course of business,Relevance of specific facts related to a course of business.
+IEA-16,Existence of judgment, order or decree is a relevant fact,Relevance of the existence of a judgment, order, or decree.
+IEA-17,Fraud or collusion in obtaining judgment,Relevance of fraud or collusion in obtaining a judgment.
+IEA-18,Facts as to pedigree,Relevance of facts related to pedigree.
+IEA-19,Admissions,Definition and effect of admissions.
+IEA-20,Proof of admissions,Formal proof of admissions.
+IEA-21,Relevancy of admissions,Relevance of admissions.
+IEA-22,When oral admissions as to contents of documents are relevant,Relevance of oral admissions regarding document contents.
+IEA-23,Admissions by persons whose position must be proved as against parties to suit,Relevance of admissions by persons whose position needs proof.
+IEA-24,Admissions by agents,Relevance of admissions by agents.
+IEA-25,Admissions by persons jointly interested with parties,Relevance of admissions by persons with joint interests.
+IEA-26,Admissions by guardians and trustees,Relevance of admissions by guardians and trustees.
+IEA-27,Admissions by persons in a representative character,Relevance of admissions by representatives.
+IEA-28,Admissions by one of several defendants,Relevance of admissions by one defendant.
+IEA-29,Admissions not conclusive proof but may estop,Admissions are not conclusive proof but can create estoppel.
+IEA-30,What matters are to be proved,Specifies what needs proof in legal proceedings.
+IEA-31,Facts of which Court must take judicial notice,Lists facts the court must judicially notice.
+IEA-32,Oral evidence,Deals with oral evidence.
+IEA-33,Relevance of oral evidence,Specifies what oral evidence is relevant.
+IEA-34,Proof of facts by oral evidence,How facts are proven through oral evidence.
+IEA-35,Oral evidence must be direct,Oral evidence must be direct.
+IEA-36,Documentary evidence,Deals with documentary evidence.
+IEA-37,Primary evidence,Defines primary evidence.
+IEA-38,Secondary evidence,Defines secondary evidence.
+IEA-39,Proof of documents by primary evidence,How documents are proven using primary evidence.
+IEA-40,Cases in which secondary evidence may be given,Specifies when secondary evidence is admissible.
+IEA-41,Proof of signature and handwriting,How signatures and handwriting are proven.
+IEA-42,Comparison of handwriting,Comparison of handwriting.
+IEA-43,Evidence as to electronic signatures,Evidence related to electronic signatures.
+IEA-44,Public documents,Defines public documents.
+IEA-45,Private documents,Defines private documents.
+IEA-46,Certified copies of public documents,Covers certified copies of public documents.
+IEA-47,Proof of public documents,How public documents are proven.
+IEA-48,Proof of private documents,How private documents are proven.
+IEA-49,Proof of genuineness of hand writing of attesting witness,Proving the handwriting of an attesting witness.
+IEA-50,Proof of execution of document,Proving the execution of a document.
+IEA-51,Presumptions as to genuineness of documents,Presumptions about document genuineness.
+IEA-52,Presumption as to documents thirty years old,Presumption regarding documents thirty years old.
+IEA-53,Presumption as to duly certified copies,Presumption about certified copies.
+IEA-54,Presumption as to production of documents,Presumption about document production.
+IEA-55,Presumption as to ancient documents,Presumption about ancient documents.
+IEA-56,Facts of which Court must take judicial notice,Facts the court must judicially notice.
+IEA-57,Evidence as to matters of opinion,Evidence related to opinions.
+IEA-58,Opinion of experts,Opinions of experts.
+IEA-59,Grounds of opinion when relevant,Grounds for relevant opinions.
+IEA-60,Opinion as to handwriting,Opinion on handwriting.
+IEA-61,Opinion as to existence of right or custom,Opinion on right or custom existence.
+IEA-62,Opinion as to usages, tenets, etc.,Opinion on usages, tenets, etc.
+IEA-63,Opinion as to meaning of foreign law,Opinion on foreign law meaning.
+IEA-64,Opinion as to identity of handwriting,Opinion on handwriting identity.
+IEA-65,Opinion as to electronic signatures,Opinion on electronic signatures.
+IEA-66,Facts bearing upon opinions,Facts relevant to opinions.
+IEA-67,Character evidence,Character evidence.
+IEA-68,Opinion as to character,Opinion on character.
+IEA-69,Evidence of character,Evidence of character.
+IEA-70,Previous good character not relevant,Previous good character irrelevance.
+IEA-71,Bad character evidence,Bad character evidence.
+IEA-72,Character as affecting damages,Character affecting damages.
+IEA-73,Dying declarations,Dying declarations.
+IEA-74,Statements made under special circumstances,Statements under special circumstances.
+IEA-75,Relevance of evidence,Relevance of evidence.
+IEA-76,Proof of statements by witnesses,Proving witness statements.
+IEA-77,Cross-examination of witnesses,Cross-examination.
+IEA-78,Re-examination,Re-examination.
+IEA-79,Impeaching credit of witness,Impeaching witness credibility.
+IEA-80,Questions tending to corroborate evidence of relevant fact,Corroborating relevant fact evidence.
+IEA-81,Questions not to be asked without reasonable grounds,Questions needing reasonable grounds.
+IEA-82,When witness may refresh memory,Witness refreshing memory.
+IEA-83,Testimony to facts stated in document,Testimony on document facts.
+IEA-84,Cross-examination as to previous statements,Cross-examination on prior statements.
+IEA-85,Evidence as to matters of opinion,Evidence on opinions.
+IEA-86,Inducing witness to answer,Inducing witness response.
+IEA-87,Questions as to irrelevant facts,Irrelevant fact questions.
+IEA-88,Evidence as to character,Character evidence.
+IEA-89,Examination of witnesses,Witness examination.
+IEA-90,Order of examination,Examination order.
+IEA-91,Right of adverse party to cross-examine,Adverse party cross-examination right.
+IEA-92,Evidence of accomplices,Accomplice evidence.
+IEA-93,Number of witnesses,Number of witnesses.
+IEA-94,Burden of proof,Burden of proof.
+IEA-95,On whom burden of proving lies,Who bears the burden.
+IEA-96,Burden of proving particular fact,Proving specific facts.
+IEA-97,Burden of proving fact to be proved to make evidence admissible,Burden of proving admissibility facts.
+IEA-98,Burden of proving sanity in criminal cases,Proving sanity in criminal cases.
+IEA-99,Burden of proving death of person known to have been alive within thirty years,Proving death of recently living person.
+IEA-100,Burden of proving that person is alive who has not been heard of for seven years,Proving life of long-unheard person.
+IEA-101,Burden of proof as to ownership,Proving ownership.
+IEA-102,Burden of proving good faith in transactions with agent,Proving good faith in agent transactions.
+IEA-103,Burden of proving existence of relationship,Proving relationship existence.
+IEA-104,Burden of proof as to fact of agency,Proving agency fact.
+IEA-105,Burden of proof as to payment,Proving payment.
+IEA-106,Burden of proving legitimacy,Proving legitimacy.
+IEA-107,Burden of proving negligence,Proving negligence.
+IEA-108,Burden of proving intention,Proving intention.
+IEA-109,Burden of proving knowledge,Proving knowledge.
+IEA-110,Burden of proof as to undue influence,Proving undue influence.
+IEA-111,Burden of proving fraud,Proving fraud.
+IEA-112,Burden of proving misrepresentation,Proving misrepresentation.
+IEA-113,Burden of proving consideration,Proving consideration.
+IEA-114,Burden of proving capacity,Proving capacity.
+IEA-114A,Presumption as to absence of consent in certain prosecution for rape,Presumption of no consent in rape cases.
+IEA-115,Estoppel,Definition of estoppel.
+IEA-116,Estoppel of tenant,Tenant estoppel.
+IEA-117,Estoppel of acceptor of bill of exchange,Acceptor estoppel.
+IEA-118,Who may testify,Competency of witnesses.
+IEA-119,Dumb witnesses,Testimony of dumb witnesses.
+IEA-120,Competency of husband and wife,Husband/wife competency.
+IEA-121,Privileged communications,Privileged communications.
+IEA-122,Professional communications,Professional communications.
+IEA-123,Evidence as to affairs of State,State affair evidence.
+IEA-124,Official communications,Official communications.
+IEA-125,Information as to commission of offences,Offense information.
+IEA-126,Professional communications,Professional communications.
+IEA-127,Confidential communications with legal advisors,Legal advisor confidentiality.
+IEA-128,Protection of witness from certain questions,Witness protection.
+IEA-129,Evidence of accomplice,Accomplice evidence.
+IEA-130,Number of witnesses,Number of witnesses.
+IEA-131,Production and inspection of documents,Document production/inspection.
+IEA-132,Giving evidence as to matters in writing,Written matter evidence.
+IEA-133,Cross-examination as to previous statements in writing,Prior written statement cross-examination.
+IEA-134,Inspection of documents referred to in evidence,Evidence document inspection.
+IEA-135,Judge's power to put questions,Judge's questioning power.
+IEA-136,Order of examination,Examination order.
+IEA-137,Right of adverse party to cross-examine,Adverse party cross-examination right.
+IEA-138,Re-examination,Re-examination.
+IEA-139,Impeaching credit of witness,Witness credibility impeachment.
+IEA-140,Questions tending to corroborate evidence of relevant fact,Corroborating relevant fact evidence.
+IEA-141,Questions not to be asked without reasonable grounds,Questions needing reasonable grounds.
+IEA-142,When witness may refresh memory,Witness memory refreshment.
+IEA-143,Testimony to facts stated in document,Document fact testimony.
+IEA-144,Cross-examination as to previous statements,Prior statement cross-examination.
+IEA-145,Evidence as to matters of opinion,Opinion evidence.
+IEA-146,Inducing witness to answer,Witness response inducement.
+IEA-147,Questions as to irrelevant facts,Irrelevant fact questions.
+IEA-148,Evidence as to character,Character evidence.
+IEA-149,Examination of witnesses,Witness examination.
+IEA-150,Order of examination,Examination order.
+IEA-151,Right of adverse party to cross-examine,Adverse party cross-examination right.
+IEA-152,Evidence of accomplices,Accomplice evidence.
+IEA-153,Number of witnesses,Number of witnesses.
+IEA-154,Power of Court to call and examine witnesses,Court's power to call witnesses.
+IEA-155,Power of Court to recall and re-examine witnesses,Court's power to recall witnesses.
+IEA-156,Power of Court to put questions to witnesses,Court's power to question witnesses.
+IEA-157,Power of Court to disallow scandalous or irrelevant questions,Court's power to disallow questions.
+IEA-158,Power of Court to control cross-examination,Court's power to control cross-examination.
+IEA-159,Power of Court to require evidence to be given through an interpreter,Court's power to require interpreters.
+IEA-160,Power of Court to view place of occurrence,Court's power to view location.
+IEA-161,Power of Court to receive evidence taken by a commission,Court's power to receive commission evidence.
+IEA-162,Power of Court to record evidence,Court's power to record evidence.
+IEA-163,Power of Court to adjourn case,Court's power to adjourn.
+IEA-164,Power of Court to reserve judgment,Court's power to reserve judgment.
+IEA-165,Power of Court to make local inspections,Court's power to inspect locally.
+IEA-166,Power of Court to order production of documents,Court's power to order production.
+IEA-167,Power of Court to administer oaths,Court's power to administer oaths.

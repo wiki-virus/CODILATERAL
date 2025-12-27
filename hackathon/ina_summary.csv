@@ -1,0 +1,103 @@
+Section,Title,Summary
+NIA-1,Short title, extent and commencement,States the Act's short title, extent, and commencement.
+NIA-2,Definitions,Defines key terms used in the Act.
+NIA-3,Interpretation,Provides rules for interpreting certain terms.
+NIA-4,What is a promissory note,Defines a promissory note.
+NIA-5,What is a bill of exchange,Defines a bill of exchange.
+NIA-6,What is a cheque,Defines a cheque.
+NIA-7,Holder,Defines the "holder" of a negotiable instrument.
+NIA-8,Holder in due course,Defines "holder in due course."
+NIA-9,Payment in due course,Defines "payment in due course."
+NIA-10,What is a "negotiable instrument,"Defines a negotiable instrument.
+NIA-11,Delivery,Defines "delivery" in the context of negotiable instruments.
+NIA-12,Inchoate stamped instruments,Deals with incomplete stamped instruments.
+NIA-13,Capacity to make, etc., negotiable instruments,Specifies who can make negotiable instruments.
+NIA-14,Liability of maker, drawer and acceptor,Outlines the liabilities of parties involved.
+NIA-15,Liability of indorser,Describes the liability of an indorser.
+NIA-16,Liability of person signing otherwise than as maker, etc.,Liability of those signing in other capacities.
+NIA-17,Acceptance,Defines "acceptance" of a bill of exchange.
+NIA-18,Presentment for acceptance,Covers presentment for acceptance.
+NIA-19,Acceptance for honour,Deals with acceptance for honor.
+NIA-20,Liability of acceptor,Specifies the acceptor's liability.
+NIA-21,Presentment for payment,Covers presentment for payment.
+NIA-22,When presentment is unnecessary,Specifies when presentment is not required.
+NIA-23,Dishonour by non-acceptance,Deals with dishonor by non-acceptance.
+NIA-24,Dishonour by non-payment,Deals with dishonor by non-payment.
+NIA-25,Notice of dishonour,Covers notice of dishonor.
+NIA-26,When notice of dishonour is unnecessary,Specifies when notice is not required.
+NIA-27,Protesting,Defines "protesting."
+NIA-28,When protest is unnecessary,Specifies when protest is not required.
+NIA-29,Notice of protest,Covers notice of protest.
+NIA-30,Liability of parties to holder in due course,Outlines the liability of parties to a holder in due course.
+NIA-31,Liability of maker, drawer and acceptor,Outlines the liability of parties in specific roles.
+NIA-32,When cheque need not be presented for payment,Specifies when cheque presentment is unnecessary.
+NIA-33,Revocation of banker's authority,Covers revocation of banker's authority.
+NIA-34,Crossed cheques,Deals with crossed cheques.
+NIA-35,Cheque crossed "generally,"Defines a "generally" crossed cheque.
+NIA-36,Cheque crossed "specially,"Defines a "specially" crossed cheque.
+NIA-37,Crossing after issue,Covers crossing a cheque after it has been issued.
+NIA-38,Payment of cheque crossed "generally,"Deals with payment of generally crossed cheques.
+NIA-39,Payment of cheque crossed "specially,"Deals with payment of specially crossed cheques.
+NIA-40,Payment in due course of crossed cheque,Covers due course payment of crossed cheques.
+NIA-41,Protection to banker paying crossed cheque,Protects the banker in certain crossed cheque payments.
+NIA-42,Protection to banker collecting payment of crossed cheque,Protects the collecting banker.
+NIA-43,Holder's right of recourse against drawer,Outlines the holder's recourse against the drawer.
+NIA-44,When cheque is equivalent to bill,Specifies when a cheque is treated like a bill.
+NIA-45,Dishonour of cheque for insufficiency of funds,Deals with dishonor due to insufficient funds.
+NIA-45A,Punishment for dishonour of cheque,Specifies the punishment for dishonoring a cheque.
+NIA-46,Notice of dishonour of cheque,Covers notice of dishonor of a cheque.
+NIA-47,When notice of dishonour of cheque is unnecessary,Specifies when notice is not required.
+NIA-48,Protesting of cheque,Covers protesting a cheque.
+NIA-49,When protesting of cheque is unnecessary,Specifies when protest is not required.
+NIA-50,Liability of drawer of cheque,Outlines the drawer's liability.
+NIA-51,Banker's liability for wrongfully dishonouring cheque,Deals with wrongful dishonor by a banker.
+NIA-52,Acceptance of hundi,Covers acceptance of hundis (Indian bills of exchange).
+NIA-53,Hundi payable to bearer,Deals with hundis payable to the bearer.
+NIA-54,Presentment of hundi,Covers presentment of hundis.
+NIA-55,Dishonour of hundi,Deals with dishonor of hundis.
+NIA-56,Notice of dishonour of hundi,Covers notice of dishonor.
+NIA-57,Protesting hundi,Deals with protesting hundis.
+NIA-58,Liability of parties to hundi,Outlines the liabilities of parties to a hundi.
+NIA-59,Foreign bills,Deals with foreign bills of exchange.
+NIA-60,Dishonour of foreign bill,Covers dishonor of foreign bills.
+NIA-61,Protest of foreign bill,Deals with protesting foreign bills.
+NIA-62,Notice of protest,Covers notice of protest.
+NIA-63,Liability of drawer of foreign bill,Outlines the liability of the drawer.
+NIA-64,Compensation to holder for dishonour of foreign bill,Covers compensation for dishonor.
+NIA-65,Drawing of bills in sets,Deals with bills drawn in sets.
+NIA-66,Acceptance of bills in sets,Covers acceptance of bills in sets.
+NIA-67,Payment of bills in sets,Deals with payment of bills in sets.
+NIA-68,Liability of acceptors of bills in sets,Outlines the liability of acceptors.
+NIA-69,Lost bills,Deals with lost bills of exchange.
+NIA-70,Bills lost or destroyed,Covers lost or destroyed bills.
+NIA-71,Provision for case of need,Deals with "case of need" situations.
+NIA-72,Noting,Defines "noting."
+NIA-73,Protest,Defines "protest."
+NIA-74,Contents of protest,Specifies the contents of a protest.
+NIA-75,Notice of protest,Covers notice of protest.
+NIA-76,Formalities of protest,Specifies the formalities of a protest.
+NIA-77,Protest for better security,Deals with protest for better security.
+NIA-78,When protest is unnecessary,Specifies when protest is not required.
+NIA-79,Evidence of protest,Covers evidence of protest.
+NIA-80,Copies of protest,Deals with copies of protest.
+NIA-81,Protest of foreign bill,Covers protest of foreign bills.
+NIA-82,Dishonour of foreign bill,Deals with dishonor of foreign bills.
+NIA-83,Notice of dishonour,Covers notice of dishonor.
+NIA-84,Liability of drawer,Outlines the drawer's liability.
+NIA-85,Compensation to holder,Covers compensation to the holder.
+NIA-86,Bill in sets,Deals with bills in sets.
+NIA-87,Acceptance of bills in sets,Covers acceptance of bills in sets.
+NIA-88,Payment of bills in sets,Deals with payment of bills in sets.
+NIA-89,Liability of acceptors,Outlines the liability of acceptors.
+NIA-90,Lost bills,Deals with lost bills.
+NIA-91,Bills lost or destroyed,Covers lost or destroyed bills.
+NIA-92,Provision for case of need,Deals with "case of need."
+NIA-93,Holidays,Specifies holidays for negotiable instruments.
+NIA-94,Days of grace,Deals with days of grace.
+NIA-95,When days of grace are not allowed,Specifies when grace days are not allowed.
+NIA-96,Maturity of bill or note,Covers maturity of bills and notes.
+NIA-97,Calculation of maturity,Deals with calculating maturity.
+NIA-98,Law as to promissory notes, bills of exchange and cheques,Specifies the law applicable.
+NIA-99,Savings,Preserves certain existing rights and liabilities.
+NIA-100,Application of the Act to hundis,Applies the Act to hundis.
+NIA-101,Power to make rules,Empowers the Central Government to make rules to carry out the purposes of the Act.  These rules can cover various aspects, such as forms, procedures, and other matters not specifically detailed in the Act itself.

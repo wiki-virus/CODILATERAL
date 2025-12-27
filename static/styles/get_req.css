@@ -1,0 +1,154 @@
+body{
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+
+}
+.container {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 600px;
+    padding: 20px;
+    /* background-color: #ffffff; */
+    /* box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); */
+    /* border-radius: 15px; */
+    display: flex;
+    display: inline-grid;
+    /* justify-content: start; */
+    align-items: center;
+}
+.nav-item{
+        font-family: "DM Serif Text", serif;
+        font-weight: bolder;
+        font-style: normal;
+        font-size: x-large;
+}
+
+.form {
+    display: flex;
+    flex-wrap: wrap; /* Ensures it wraps on smaller screens */
+    gap: 10px; /* Adds spacing between input and button */
+    width: 100%;
+}
+
+.search {
+    flex: 1; /* Makes the input responsive */
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    outline: none;
+    height: 2.4rem;
+    font-size: 1rem;
+    border-radius: 89px;
+    border-end-end-radius: 0px;
+    border-top-right-radius: 0px;
+
+    height: 2.4rem;
+    border-right: 0px;
+    padding-right: 0px;
+    margin-right: 0px;
+}
+
+.button {
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+    background-color: white;
+    border-start-start-radius: 0px;
+    border-bottom-left-radius: 0px;
+    position: relative;
+    right: 0.66em;
+    height: 2.4rem;
+    border-left: 0px;
+}
+.searc:hover .search { /* Input hover effect */
+    background-color: #f0f0f0; /* Example background color */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.searc:hover .button { /* Button hover effect */
+    background-color: #007bff; /* Example background color */
+    color: white; /* Example text color change */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition */
+}
+
+/* Optional: Style the button's icon */
+.button .icon {
+    transition: filter 0.3s ease; /* Smooth transition for icon */
+}
+
+.searc:hover .button .icon {
+    filter: invert(100%); /* Example icon color change (inverts the colors) */
+}
+
+/* Optional: Reset styles on mouseout */
+.searc:not(:hover) .search {
+    background-color: white; /* Or your default background color */
+}
+
+.searc:not(:hover) .button {
+    background-color: transparent; /* Or your default background color */
+    color: inherit; /* Reset text color */
+}
+
+.searc:not(:hover) .button .icon {
+    filter: none; /* Reset icon filter */
+}
+
+
+.icon {
+    width: 20px;
+    height: 20px;
+    fill: white;
+    pointer-events: none;
+}
+.click{
+    color: rosybrown;
+}
+.click:hover{
+    background-color: #a3ac98;
+    border: 1px dotted black;
+    color: white;
+}
+
+
+.mode-change {
+    cursor: pointer;
+    cursor: pointer;
+    /* padding: 10px 15px; */
+    /* background-color: #007bff; */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 3.5rem;
+    height: 2rem;
+    border-radius: 20px;
+    padding: 0px;
+}
+
+
+.mode-change:hover {
+
+}
+.mode-form{
+    display: inline;
+    position: relative;
+    left: 39%;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.navigate{
+    color: beige;
+}
